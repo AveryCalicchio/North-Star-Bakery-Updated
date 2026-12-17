@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | North Star Bakery</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+<header>
+<h1>North Star Bakery</h1>
+<nav aria-label="Primary">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+</header>
+<main>
+    
+<h2>Orders and Inquiries</h2>
+<p>Place your orders in the form below and we'll call you when your order is ready.</p>
+
+<fieldset>
+    <legend>Orders</legend>
+
+    <form>
+        <label for="full_name">Full Name</label><br>
+        <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            placeholder="Enter your first and last name"
+            required
+        ><br>
+
+        <label for="phone_number">Phone Number</label><br>
+        <input
+            type="tel"
+            id="phone_number"
+            name="phone_number"
+            placeholder="Enter your phone number"
+            required
+        ><br>
+
+        <label for="order">Order</label><br>
+        <input type="text" id="order" name="order" required>
+
+        <button type="submit">Place Order</button>
+    </form>
+</fieldset>
+
+<p>Leave any questions of concerns you may have below.</p>
+
+<fieldset class="inquiries">
+        <legend>Inquiries</legend>
+    <form>
+        <input type="text" name="full_name"><br>
+        <button type="submit">Send</button>
+    </form>
+</fieldset>
+
+<section>
+<h2>Hours</h2>
+    <p>Weekdays:7am-3pm</p>
+    <p>Weekends:Closed</p>
+</section>
+
+<section>
+<h2>Location</h2>
+<p>515 E 12th St<br>
+New York, NY 10009</p>
+</section>
+</main>
+
+<footer>
+<h2>Navigation</h2>
+   <nav aria-label="Primary">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+   </nav> 
+</footer>
+</body>
+<script src="../javaScript/bakery-cart.js"></script>
+</html>
